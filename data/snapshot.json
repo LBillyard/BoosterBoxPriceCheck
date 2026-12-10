@@ -1,18 +1,18 @@
 {
-  "scraped_at": "2026-12-09T12:06:29.201225+00:00",
+  "scraped_at": "2026-12-10T00:12:12.098017+00:00",
   "fx": {
-    "usd_to_gbp": 0.76978,
-    "fetched_at": "2026-12-09T12:06:29.201225+00:00"
+    "usd_to_gbp": 0.76645,
+    "fetched_at": "2026-12-10T00:12:12.098017+00:00"
   },
   "prices": {
     "loose": {
       "usd": 35418.24,
-      "gbp": 27264.25
+      "gbp": 27146.31
     }
   },
   "last_sold": {
     "usd": 35500.0,
-    "gbp": 27327.19,
+    "gbp": 27208.97,
     "date": "2026-12-01"
   },
   "listings": [],
@@ -21,7 +21,7 @@
       "source": "pricecharting",
       "title": "Heritage / auction (via PriceCharting)",
       "usd": 35500.0,
-      "gbp": 27327.19,
+      "gbp": 27208.97,
       "date": "2026-12-01",
       "url": "https://www.pricecharting.com/game/pokemon-base-set/booster-box",
       "seller_name": null,
@@ -34,7 +34,7 @@
       "source": "ebay_api_us",
       "title": "Pokemon Black & White Base Set Booster Box 2011 | Factory Sealed",
       "usd": 15999.0,
-      "gbp": 12315.71,
+      "gbp": 12262.43,
       "url": "https://www.ebay.com/itm/318627661035?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4a2fb044eb:g:OxkAAeSwWXRqcMnF",
       "seller_name": "loosepacks",
       "seller_feedback": 296,
@@ -44,7 +44,7 @@
       "source": "ebay_api_us",
       "title": "Pokemon Diamond & Pearl Base Set Booster Box 2007 | Factory Sealed",
       "usd": 31699.0,
-      "gbp": 24401.26,
+      "gbp": 24295.7,
       "url": "https://www.ebay.com/itm/318627661164?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4a2fb0456c:g:o74AAeSwqolq-6dK",
       "seller_name": "loosepacks",
       "seller_feedback": 296,
@@ -54,8 +54,8 @@
       "source": "ebay_api_us",
       "title": "Pokemon Base Set Unlimited Booster Box GREEN WING CHARIZARD Sealed English MINT",
       "usd": 40000.0,
-      "gbp": 30791.2,
-      "url": "https://www.ebay.com/itm/137963800819?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item201f4888f3:g:0KEAAeSwTAVqPFL1&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nJCbnKF62Xj2I53%2FcwYeLt%2BkqZ%2F7RXiAmf9wMuWMwBpmithYDotQKqBEyvENC9wTFMwUNc7Beyx40qt0i1edQp7cDyOiJe2c2BL2vYf1i9BI1Z42N9JMAlcplcqDavxIix3WhKuJ1R4vm5hzjAzChKXHk%2FychVfourdX1fhsqvJGyp1Oy2ZFSga26%2Fpru3exzmrEctzanVTn0%2Bnr%2Bgy%2FrPEtEdwhHAjpvHCWPmCgA%2B2mBqJ0vtUvfANjvIMu%2FQXb4yCg%2F6NHLR03sn5G5SyIM1yJvT6n%2FKH%2BpRUqAlfyCEAfdBGuB%2B86U9KKC42Msqp1cSmWhiiXcOseMcc%2FC0rRct",
+      "gbp": 30658.0,
+      "url": "https://www.ebay.com/itm/137963800819?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item201f4888f3:g:0KEAAeSwTAVqPFL1&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7nJCbnKF62Xj2I53%2FcwYeLt%2BkqZ%2F7RXiAmf9wMuWMwBpmithYDotQKqBEyvENC9wTFMwUNc7Beyx40qt0i1edQp7cDyOiJe2c2BL2vYf1i9BI1Z42N9JMAlcplcqDavxIgVP9B0vu9%2Fdj9Ut6vUhx%2FY8aUySSJDRCUxpWO00j5kRzha7A5EPd694mLN8%2BIL560oGhcFfaK0C9HyPOVg1lxOXHh6nLJVipJMvoTsTFCeKMS5hFUb3GAkpiH%2F0K9H8DVmclHkxG2%2BwBm7j7nMXH0%2Bc5xQCyLiwCsnMD0nP5j8WABQ6vBN4ETGhU7CpdoItKWPW%2FwPGiBwSiZZs9uKfDE9",
       "seller_name": "akim026",
       "seller_feedback": 110,
       "seller_positive_pct": 90.0
@@ -64,8 +64,8 @@
       "source": "ebay_api_us",
       "title": "1999 Pokemon Base Set Unlimited Booster Box Blue Wing Factory Sealed",
       "usd": 42011.7,
-      "gbp": 32339.77,
-      "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7miowhsKW7sfNGtKKhr7fgZPrg4ehFhV6fYXIe0azKM2%2FbyVxCAkGFYTAVfqmLnfHKfXMIAyVmyfcTzEjsjVGX9y4GrCLGKMmqaeaXjfj2Fs8SRiP%2FxQsDYtsG5G3igzX6d0ne9iRH2qKu3sjPArGkzWpAFs4hgTQH5KvogNsYxO06WuX1cQxKUP6Qka9WjJTI6heUFfTYX5rqsizxb7U6x1yUDikHOWtXgxSSBCkKI%2Bu%2B5y1pskIjeazCGVCVsyasvVI9Bkov9ei7koLOss6m32E%2Bt4%2BzvIrmummGOohNHCq5ycYl4n4RLwkKyAoZTsz8re%2BMzw27t52k7zNBgV6vk",
+      "gbp": 32199.87,
+      "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7miowhsKW7sfNGtKKhr7fgZPrg4ehFhV6fYXIe0azKM2%2FbyVxCAkGFYTAVfqmLnfHKfXMIAyVmyfcTzEjsjVGX9y4GrCLGKMmqaeaXjfj2Fs8SRiP%2FxQsDYtsG5G3igzX7UUkznxyt3x4457mvUk4aamsUrbC%2BYC91ZdGr%2BjvqXo6j9GRUNwXDgEqJnbMnodl1hR%2F5480dzMf80iLVGcR99rwDG7ysNSHueQpJW0p65lTPMIzXis5TBvs3SJBTBlOCw2z8v4NhmkyL1N1rMvhgCCGYrBtUNH%2FLspJj5UvHaAqY25yYy%2F6vIrKPnP6E0R%2F3kW3%2BpfWeoZqLhqej2IDe6",
       "seller_name": "kohdeadman",
       "seller_feedback": 31,
       "seller_positive_pct": 100.0
@@ -74,17 +74,17 @@
       "source": "ebay_api_us",
       "title": "POKEMON 1999 BASE SET UNLIMITED BOOSTER BOX WOTC TCG ENGLISH FACTORY SEALED U.S",
       "usd": 45999.98,
-      "gbp": 35409.86,
+      "gbp": 35256.68,
       "url": "https://www.ebay.com/itm/407227284790?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item5ed0a33d36:g:eWYAAeSwy4NqrW0I",
       "seller_name": "cccentral",
-      "seller_feedback": 17818,
+      "seller_feedback": 17824,
       "seller_positive_pct": 100.0
     },
     {
       "source": "ebay_api_us",
       "title": "Pokemon Base Set Booster Box !  Factory Sealed, Heavy! 1 owner. READ description",
       "usd": 49995.0,
-      "gbp": 38485.15,
+      "gbp": 38318.67,
       "url": "https://www.ebay.com/itm/277369872426?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item409488602a:g:coQAAOSwsLtjG2xn",
       "seller_name": "thepokiistore",
       "seller_feedback": 311,
@@ -94,7 +94,7 @@
       "source": "ebay_api_us",
       "title": "1999 Pokemon Base Set Unlimited Booster Box WOTC Sealed Mint Blue Wing Charizard",
       "usd": 50000.0,
-      "gbp": 38489.0,
+      "gbp": 38322.5,
       "url": "https://www.ebay.com/itm/236017015392?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item36f3b5da60:g:P84AAeSwaGln327A",
       "seller_name": "garys_pokemart",
       "seller_feedback": 462,
@@ -104,7 +104,7 @@
       "source": "ebay_api_us",
       "title": "Pokemon Base Set Green Wing Unlimited Booster Box 1999 WOTC Factory Sealed",
       "usd": 52699.0,
-      "gbp": 40566.64,
+      "gbp": 40391.15,
       "url": "https://www.ebay.com/itm/315005009497?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4957c2fe59:g:v4IAAeSwVONrB2wD",
       "seller_name": "loosepacks",
       "seller_feedback": 296,
@@ -114,17 +114,17 @@
       "source": "ebay_api_us",
       "title": "1999 Pokemon Base Set Unlimited Booster Box Green Wing Factory Sealed WOTC 36 Pk",
       "usd": 55000.0,
-      "gbp": 42337.9,
+      "gbp": 42154.75,
       "url": "https://www.ebay.com/itm/366771782437?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item55654d4325:g:ac8AAeSw2l9q5MCo",
       "seller_name": "weedles_warehouse",
-      "seller_feedback": 12873,
+      "seller_feedback": 12878,
       "seller_positive_pct": 100.0
     },
     {
       "source": "ebay_api_us",
       "title": "Pokemon Base Set Booster Box Unlimited 1999 WOTC Factory Sealed English 36 Packs",
       "usd": 55000.0,
-      "gbp": 42337.9,
+      "gbp": 42154.75,
       "url": "https://www.ebay.com/itm/285176228006?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4265d3e8a6:g:SzYAAeSw2eVopNgs",
       "seller_name": "villoham",
       "seller_feedback": 214,
@@ -134,8 +134,8 @@
       "source": "ebay_api_us",
       "title": "1999 Pokemon TCG Green Wing Charizard Base Set Booster Box FACTORY SEALED!!",
       "usd": 59900.0,
-      "gbp": 46109.82,
-      "url": "https://www.ebay.com/itm/335159451354?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4e090f5eda:g:BG4AAOSw~lVldh2V&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7n3KERzDPOzEYXYWjuE0qZ%2BTbSkOJzPOXcsIaPbmFXwTRxKZkNGoLFoNULJlFa7GC3xvjRwEtHGJc2AHNWhob2Yxhb8R2zLkgARkHrDO53eKCh%2FXmAUfpELUGTUZwgQI4sW3HB8ZxPNWrgDe7bCobH2mLQ56%2FCFyuLKWx6pYSraJgfgR9GaOt2A3hGJ4099QHJ8TTBuWA4Big0RhMOAH2%2FnfcXHuAgu7FbAPrz8tVn6l%2BU3Tkr6XJXGFApscVzmfxkJfnjunvwoeEZR%2FdKZh%2FkdTBrfd3RylDWDAv0tNfmMsoPGwjzILa13Ba1GULyUb3M925UGQCRtkC8OFWnY%2B3Hd",
+      "gbp": 45910.35,
+      "url": "https://www.ebay.com/itm/335159451354?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4e090f5eda:g:BG4AAOSw~lVldh2V&amdata=enc%3AAQALAAABEOf5zIIojhOf%2BkQK%2Bxzjn7n3KERzDPOzEYXYWjuE0qZ%2BTbSkOJzPOXcsIaPbmFXwTRxKZkNGoLFoNULJlFa7GC3xvjRwEtHGJc2AHNWhob2Yxhb8R2zLkgARkHrDO53eKCh%2FXmAUfpELUGTUZwgQI4ukb87YnQnxwBiLgtYgiDLHSV3CMGTk%2B%2Fz2RM7JvWMubiHd8MtBk%2Fi0hVOx6YGAA6pTyPhvFCEN%2FJvt%2BQVJq5pzgEhvg8NwjTNjqWKFg4sub4caM6mCf13i5EoR0DSIn8SzHIHH%2FFvwSei6f94q8GOlSRKDMCAK6xawwZwzKPaApTUNzA2bly4zJsEOO7SADR3zfdaX7KxekfNjf0Ffh9R1",
       "seller_name": "smokiestradingco",
       "seller_feedback": 299,
       "seller_positive_pct": 100.0
@@ -144,7 +144,7 @@
       "source": "ebay_api_us",
       "title": "1999 Pokemon Base Set Unlimited Booster Box WOTC Sealed",
       "usd": 80000.0,
-      "gbp": 61582.4,
+      "gbp": 61316.0,
       "url": "https://www.ebay.com/itm/335765516351?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4e2d2f303f:g:OXcAAOSwpgJngZvN",
       "seller_name": "trust-always",
       "seller_feedback": 841,
