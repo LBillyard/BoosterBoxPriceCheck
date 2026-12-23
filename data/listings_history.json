@@ -23,7 +23,7 @@
     "seller_feedback": 410,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-05-17T14:29:55Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|335765516351|0",
@@ -36,7 +36,7 @@
     "seller_feedback": 834,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-05-17T14:29:55Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|315005009497|0",
@@ -725,7 +725,7 @@
     "seller_feedback": 193,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-06-03T03:29:27Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|198215232725|0",
@@ -1479,7 +1479,7 @@
     "seller_feedback": 228,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-08-22T00:50:20Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|317195901292|0",
@@ -1531,7 +1531,7 @@
     "seller_feedback": 17408,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-09-19T02:35:27Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|317195901292|0",
@@ -2272,7 +2272,7 @@
     "seller_feedback": 287,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-11-18T19:49:04Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|167882266674|0",
@@ -2597,7 +2597,7 @@
     "seller_feedback": 110,
     "seller_positive_pct": 90.0,
     "first_seen": "2026-12-13T00:13:10Z",
-    "last_seen": "2026-12-23T00:09:22Z"
+    "last_seen": "2026-12-23T12:05:02Z"
   },
   {
     "item_id": "v1|167882266674|0",
@@ -2689,5 +2689,18 @@
     "seller_positive_pct": 100.0,
     "first_seen": "2026-12-22T12:04:49Z",
     "last_seen": "2026-12-23T00:09:22Z"
+  },
+  {
+    "item_id": "v1|167882266674|0",
+    "source": "ebay_api_us",
+    "title": "1999 Pokemon Base Set Unlimited Booster Box Blue Wing Factory Sealed",
+    "usd_cents": 4172768,
+    "gbp_cents": null,
+    "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxFRooXShHkaKfppa%2BrgWEQmzGyJIkc%2BE16L9KCndgqEbw0aMaiiiKP2sXj7iwDI5IndNSBQoQ7GL9E2Y5EYvRgqz0F%2Bnq0TWAN8St4V0IYoYPBexY%2BxpExSnH1PNYUSBFePY2fbSgT5RSCqgVbclNueTS42CsOPNh8mfCR5CxJLLS51fItwnfheWgMv49HB2j1mNq9M7zf5Wc7lCqYMIFURyMg69%2FMADqqWesGO1BAOYWAvxAii7xTeEbYq2gHrQNQr5bgI%2BZDqkPzZAlaVQODtZ4pfI11VvqN5pJw8r%2FZxHS3DbuvDnzIbWV8rssrzbT2IE%2BXTbtLnQFrxKIlCO1",
+    "seller_name": "kohdeadman",
+    "seller_feedback": 31,
+    "seller_positive_pct": 100.0,
+    "first_seen": "2026-12-23T12:05:02Z",
+    "last_seen": "2026-12-23T12:05:02Z"
   }
 ]

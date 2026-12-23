@@ -1,8 +1,8 @@
 {
-  "scraped_at": "2026-12-23T00:09:22.086268+00:00",
+  "scraped_at": "2026-12-23T12:05:02.514714+00:00",
   "fx": {
     "usd_to_gbp": 0.78212,
-    "fetched_at": "2026-12-23T00:09:22.086268+00:00"
+    "fetched_at": "2026-12-23T12:05:02.514714+00:00"
   },
   "prices": {
     "loose": {
@@ -37,7 +37,7 @@
       "gbp": 12513.14,
       "url": "https://www.ebay.com/itm/318627661035?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4a2fb044eb:g:ke8AAeSwVXhrI3jm",
       "seller_name": "loosepacks",
-      "seller_feedback": 313,
+      "seller_feedback": 314,
       "seller_positive_pct": 100.0
     },
     {
@@ -45,7 +45,7 @@
       "title": "Pokemon Base Set Unlimited Booster Box GREEN WING CHARIZARD Sealed English MINT",
       "usd": 39000.0,
       "gbp": 30502.68,
-      "url": "https://www.ebay.com/itm/137963800819?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item201f4888f3:g:0KEAAeSwTAVqPFL1&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxMY49e0%2FgY9ZHporhTqh%2FOMaFYXy9e5ntjsn1K%2BCGyQERZPyZ1Dnb%2FyYZ0EFmVFViJGESW3KBMc0gwjYC9hW9DOiGXGk0V3WUzydH5OqvrCwJjQKkOJ7tUPoFU5yU28xBHMFxjCr4oM9WsgkLsAd3xH6gr9Ebkrrpb%2F32GOgxFX%2FdrqD%2FaUFaSojV6J8BNLcJAFY4qnj95QQY84xUrKErS5GPBvna3kZJdMljntb5x6hElr97OAQdFOayPN%2FtLaf%2Fi3LZLrt4kpHVtE0jTmZTl%2B%2BUj0cqULE0l%2BelXEAR5IvOJ1KFEMSzQm%2B3OwEEIbz4QZm1cucPLICScWeFETf7",
+      "url": "https://www.ebay.com/itm/137963800819?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item201f4888f3:g:0KEAAeSwTAVqPFL1&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxMY49e0%2FgY9ZHporhTqh%2FOMaFYXy9e5ntjsn1K%2BCGyQERZPyZ1Dnb%2FyYZ0EFmVFViJGESW3KBMc0gwjYC9hW9DOiGXGk0V3WUzydH5OqvrCwJjQKkOJ7tUPoFU5yU28yMo74yqagtkotlwXjV3uaG%2FNxZbKJj57huyhWzZ2Xg6tOSd%2BdIbJehI3RpsmW00qYgsVSuJUvrjLhGis6nDES2Eak%2FIX1n%2F7C73jrm%2FyMQWHRb9k0S4i5Mq7JsE3Lf6dqNo2Cs4eovT0AFqPm1uIYtrNaJbJGcpbFwqLbXUp1Uwrl9%2FLwtF%2F9KBEYfy5H4Q4%2FIXx5gXMD56SZzDTLtBHpb",
       "seller_name": "akim026",
       "seller_feedback": 110,
       "seller_positive_pct": 90.0
@@ -53,9 +53,9 @@
     {
       "source": "ebay_api_us",
       "title": "1999 Pokemon Base Set Unlimited Booster Box Blue Wing Factory Sealed",
-      "usd": 41655.1,
-      "gbp": 32579.29,
-      "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxFRooXShHkaKfppa%2BrgWEQmzGyJIkc%2BE16L9KCndgqEbw0aMaiiiKP2sXj7iwDI5IndNSBQoQ7GL9E2Y5EYvRgqz0F%2Bnq0TWAN8St4V0IYoYPBexY%2BxpExSnH1PNYUSDfuh5WAK74VeIlDDjy2KXWLJn19XOD5I5mLB8VKEfamm2MByCurtv%2BBI5LJ7b1wbpsftmqwuZLd3G0T5qoTl0ac8whgHJioz%2Fp4YbBhQdz2TIw%2FJyE3dbgxPW7dGvXPaMqSGQUS70zmnyZuWECrqDd2COPQPQZfoCNF%2BsVBNHzVlmisYTLqt6fau6sr%2BpZPticq84LocdPeYqoaHkF6ZBN",
+      "usd": 41727.68,
+      "gbp": 32636.05,
+      "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxFRooXShHkaKfppa%2BrgWEQmzGyJIkc%2BE16L9KCndgqEbw0aMaiiiKP2sXj7iwDI5IndNSBQoQ7GL9E2Y5EYvRgqz0F%2Bnq0TWAN8St4V0IYoYPBexY%2BxpExSnH1PNYUSBFePY2fbSgT5RSCqgVbclNueTS42CsOPNh8mfCR5CxJLLS51fItwnfheWgMv49HB2j1mNq9M7zf5Wc7lCqYMIFURyMg69%2FMADqqWesGO1BAOYWAvxAii7xTeEbYq2gHrQNQr5bgI%2BZDqkPzZAlaVQODtZ4pfI11VvqN5pJw8r%2FZxHS3DbuvDnzIbWV8rssrzbT2IE%2BXTbtLnQFrxKIlCO1",
       "seller_name": "kohdeadman",
       "seller_feedback": 31,
       "seller_positive_pct": 100.0
@@ -67,7 +67,7 @@
       "gbp": 35977.5,
       "url": "https://www.ebay.com/itm/407227284790?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item5ed0a33d36:g:eWYAAeSwy4NqrW0I",
       "seller_name": "cccentral",
-      "seller_feedback": 17880,
+      "seller_feedback": 17882,
       "seller_positive_pct": 100.0
     },
     {
@@ -87,7 +87,7 @@
       "gbp": 41216.94,
       "url": "https://www.ebay.com/itm/315005009497?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item4957c2fe59:g:NasAAeSw9HxrHD8j",
       "seller_name": "loosepacks",
-      "seller_feedback": 313,
+      "seller_feedback": 314,
       "seller_positive_pct": 100.0
     },
     {
