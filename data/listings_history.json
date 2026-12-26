@@ -23,7 +23,7 @@
     "seller_feedback": 410,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-05-17T14:29:55Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|335765516351|0",
@@ -36,7 +36,7 @@
     "seller_feedback": 834,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-05-17T14:29:55Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|315005009497|0",
@@ -725,7 +725,7 @@
     "seller_feedback": 193,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-06-03T03:29:27Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|198215232725|0",
@@ -1479,7 +1479,7 @@
     "seller_feedback": 228,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-08-22T00:50:20Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|317195901292|0",
@@ -1531,7 +1531,7 @@
     "seller_feedback": 17408,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-09-19T02:35:27Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|317195901292|0",
@@ -1622,7 +1622,7 @@
     "seller_feedback": 292,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-10-09T04:00:23Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|398209575789|0",
@@ -2272,7 +2272,7 @@
     "seller_feedback": 287,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-11-18T19:49:04Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|167882266674|0",
@@ -2727,7 +2727,7 @@
     "seller_feedback": 178,
     "seller_positive_pct": 100.0,
     "first_seen": "2026-12-24T12:04:57Z",
-    "last_seen": "2026-12-26T00:09:03Z"
+    "last_seen": "2026-12-26T12:04:37Z"
   },
   {
     "item_id": "v1|167882266674|0",
@@ -2741,5 +2741,18 @@
     "seller_positive_pct": 100.0,
     "first_seen": "2026-12-25T12:05:15Z",
     "last_seen": "2026-12-26T00:09:03Z"
+  },
+  {
+    "item_id": "v1|167882266674|0",
+    "source": "ebay_api_us",
+    "title": "1999 Pokemon Base Set Unlimited Booster Box Blue Wing Factory Sealed",
+    "usd_cents": 4169281,
+    "gbp_cents": null,
+    "url": "https://www.ebay.com/itm/167882266674?_skw=pokemon+base+set+booster+box+wotc+sealed&hash=item2716901832:g:GzIAAeSwiQdqtH-2&amdata=enc%3AAQAMAAABEDjpraP0y%2FlFjxwOn%2FEnhiLxFRooXShHkaKfppa%2BrgWEQmzGyJIkc%2BE16L9KCndgqEbw0aMaiiiKP2sXj7iwDI5IndNSBQoQ7GL9E2Y5EYvRgqz0F%2Bnq0TWAN8St4V0IYoYPBexY%2BxpExSnH1PNYUSATe%2BxE12RXKxJBHyBLOxAniN4zpJlNZCGv1brEUL%2FxRPgpKymwGKPVJrtUFleqCRJSPP5ZZY4e%2FZhkHauEJUCEdWkCjgQhD%2F1mjf30VG7QWooTFFFa3wthKZlvRsaUoZaNdImHYdnBD%2BjLcud93S3YqCe5NtE2vtywkej9B7Ylz2pXfOhVEKkRuyC4r%2FcZYnNVdqP6wohphMoRJk0HEN7D",
+    "seller_name": "kohdeadman",
+    "seller_feedback": 31,
+    "seller_positive_pct": 100.0,
+    "first_seen": "2026-12-26T12:04:37Z",
+    "last_seen": "2026-12-26T12:04:37Z"
   }
 ]
